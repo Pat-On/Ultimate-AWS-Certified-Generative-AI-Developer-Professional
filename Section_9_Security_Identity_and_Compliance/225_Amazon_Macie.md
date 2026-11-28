@@ -4,8 +4,12 @@
 
 ## How it works
 
-```
-S3 buckets ──analyzed by──► Macie ──findings──► EventBridge ──► SNS, Lambda, ...
+```mermaid
+flowchart LR
+    S3["S3 buckets"] -->|"analyzed by"| M["Macie"]
+    M -->|"findings"| EB["EventBridge"]
+    EB --> SNS["SNS"]
+    EB --> L["Lambda, ..."]
 ```
 
 - Enable it in **one click** and choose the **S3 buckets** to scan.
