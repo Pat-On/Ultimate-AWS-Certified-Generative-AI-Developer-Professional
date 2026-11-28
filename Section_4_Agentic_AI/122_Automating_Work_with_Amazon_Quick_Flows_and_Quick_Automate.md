@@ -33,19 +33,12 @@ Steps come from five categories. A flow uses as many or as few as it needs, in a
 
 ## Quick Flows vs Quick Automate
 
-```
-                  Quick Flows                              Quick Automate
-Who it's for      Individual users - personal and team     Centralised and enterprise-wide; runs
-                  productivity                             independently of any one user
-Scope and         Shorter tasks: generating reports,       Long-running, high-volume: loan
-duration          drafting content, responding to tickets  applications, invoice processing,
-                                                           vendor compliance
-Customisation     A simple set of no-code building blocks  Control flow logic, case management,
-                                                           error handling, custom code,
-                                                           human-in-the-loop
-Availability      All plans                                Enterprise only - not available on
-                                                           Free or Plus
-```
+| | **Quick Flows** | **Quick Automate** |
+|---|---|---|
+| Who it's for | Individual users: personal and team productivity | Centralised and enterprise-wide; runs independently of any one user |
+| Scope and duration | Shorter tasks: generating reports, drafting content, responding to tickets | Long-running, high-volume: loan applications, invoice processing, vendor compliance |
+| Customisation | A simple set of no-code building blocks | Control flow logic, case management, error handling, custom code, human-in-the-loop |
+| Availability | All plans | Enterprise only: not available on Free or Plus |
 
 ## Exam takeaways
 
