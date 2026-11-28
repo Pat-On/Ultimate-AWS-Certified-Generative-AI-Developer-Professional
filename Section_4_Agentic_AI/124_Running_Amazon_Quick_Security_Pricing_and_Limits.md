@@ -17,16 +17,15 @@ Quick runs on the identity, network and compliance controls your security team a
 
 A **30-day trial** is available. **Free** and **Plus** need **no AWS account**: they have their own login and user base, open to anyone. **Professional** and **Enterprise** need an AWS account.
 
-```
-                                   Free             Plus             Professional  Enterprise
-Price / user / month               $0               $20 (annual)     $20           $40
-Sign-up                            Email or social  Email or social  AWS account   AWS account
-Custom chat agents                 -                Yes              Yes           Yes
-Shared spaces and knowledge bases  -                Yes              Yes           Yes
-Create dashboards and datasets     -                -                -             Yes
-Quick Automate                     -                -                -             Yes
-Pooled index storage               ~1 GB            10 GB            25 GB         50 GB
-```
+| | **Free** | **Plus** | **Professional** | **Enterprise** |
+|---|---|---|---|---|
+| Price / user / month | $0 | $20 (annual) | $20 | $40 |
+| Sign-up | Email or social | Email or social | AWS account | AWS account |
+| Custom chat agents | - | Yes | Yes | Yes |
+| Shared spaces and knowledge bases | - | Yes | Yes | Yes |
+| Create dashboards and datasets | - | - | - | Yes |
+| Quick Automate | - | - | - | Yes |
+| Pooled index storage | ~1 GB | 10 GB | 25 GB | 50 GB |
 
 - **Free**: single user, about 1 GB index storage, no published agent-hour entitlement and no way to buy more. The plan itself does not expire; the 30-day **Plus** trial does.
 - Free to Plus adds bigger storage quotas, **sharing of spaces and knowledge bases** and **custom chat agents** (not system chat agents).
