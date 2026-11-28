@@ -20,9 +20,33 @@ A **serverless user database** for web and mobile apps:
 
 ### Integrations
 
+**With API Gateway:**
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant P as Cognito User Pool
+    participant G as API Gateway
+    participant L as Lambda
+    U->>P: Authenticate
+    P-->>U: Token
+    U->>G: Request with token
+    G->>P: Verify token
+    G->>L: Request with user identity
 ```
-API Gateway:  user ──authenticate──► User Pool ──token──► user ──token──► API Gateway ──identity──► Lambda
-ALB:          user ──► ALB (listener rules) ──authenticate──► User Pool ──► ALB ──identity headers──► backend
+
+**With Application Load Balancer** (configured in listener rules):
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant A as Application Load Balancer
+    participant P as Cognito User Pool
+    participant B as Backend
+    U->>A: Request
+    A->>P: Authenticate
+    P-->>A: Login confirmed
+    A->>B: Request with identity headers
 ```
 
 The **API Gateway** or **ALB** verifies the login, so the backend does not have to.
