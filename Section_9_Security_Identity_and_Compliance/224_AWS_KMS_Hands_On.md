@@ -33,18 +33,24 @@ Commands from the course script `kms-demo-cli.sh`. Put some text in `ExampleSecr
 
 ```bash
 # 1. Encrypt (output is base64 text)
-aws kms encrypt --key-id alias/tutorial --plaintext fileb://ExampleSecretFile.txt \
-  --output text --query CiphertextBlob --region eu-west-2 > ExampleSecretFileEncrypted.base64
+aws kms encrypt --key-id alias/tutorial \
+  --plaintext fileb://ExampleSecretFile.txt \
+  --output text --query CiphertextBlob \
+  --region eu-west-2 > ExampleSecretFileEncrypted.base64
 
 # 2. Decode to the binary ciphertext (Linux / macOS)
-cat ExampleSecretFileEncrypted.base64 | base64 --decode > ExampleSecretFileEncrypted
+cat ExampleSecretFileEncrypted.base64 \
+  | base64 --decode > ExampleSecretFileEncrypted
 
 # 3. Decrypt (output is base64 text)
-aws kms decrypt --ciphertext-blob fileb://ExampleSecretFileEncrypted \
-  --output text --query Plaintext --region eu-west-2 > ExampleFileDecrypted.base64
+aws kms decrypt \
+  --ciphertext-blob fileb://ExampleSecretFileEncrypted \
+  --output text --query Plaintext \
+  --region eu-west-2 > ExampleFileDecrypted.base64
 
 # 4. Decode to recover the original text
-cat ExampleFileDecrypted.base64 | base64 --decode > ExampleFileDecrypted.txt
+cat ExampleFileDecrypted.base64 \
+  | base64 --decode > ExampleFileDecrypted.txt
 ```
 
 On Windows, decode with `certutil -decode <input> <output>`.
